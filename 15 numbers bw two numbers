@@ -1,0 +1,12 @@
+n1 = float(input("Enter first number: "))
+n2 = float(input("Enter second number: "))
+if n1>n2:
+    gap = (n1-n2) / 16
+    y = n2
+else:
+    gap = (n2-n1) / 16
+    y = n1 
+print("The 15 intermediate numbers are:")
+for i in range(1, 16):
+    y = y + gap
+    print(y)
